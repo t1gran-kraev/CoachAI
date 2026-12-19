@@ -46,4 +46,4 @@ Python (только стандартная библиотека), интерф�
 ---
 
 Исходный код закрыт. © 2026 Тигран Краев. Все права защищены.
-Связаться: [профиль на Freelancehunt](https://freelancehunt.com/freelancer/T1gran-Kraev.html) · [Портфолио](https://t1gran-kraev.github.io/)
+Связаться: [Telegram @T1granKraev](https://t.me/T1granKraev) · [Портфолио](https://t1gran-kraev.github.io/)
